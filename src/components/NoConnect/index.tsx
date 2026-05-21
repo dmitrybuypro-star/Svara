@@ -29,7 +29,7 @@ export function NoConnect({ isVisible, onRetry }: NoConnectProps) {
               style={{
                 width: '69px',
                 height: '69px',
-                backgroundColor: '#FF443A',
+                backgroundColor: 'var(--red)',
                 borderRadius: '50%',
                 display: 'flex',
                 alignItems: 'center',

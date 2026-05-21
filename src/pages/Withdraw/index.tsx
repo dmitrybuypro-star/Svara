@@ -56,13 +56,13 @@ export function Withdraw({ balance, setCurrentPage, setWithdrawAmount }: Withdra
           variant="tertiary"
           size="sm"
           onClick={handleMaxClick}
-          className="!h-[25px] !w-[57px] !px-2 !py-1 !rounded-lg !bg-[#2E2B33] !text-[#C9C6CE] !font-medium !text-[14px]"
+          className="!h-[25px] !w-[57px] !px-2 !py-1 !rounded-lg !bg-primary !text-hint !font-medium !text-[14px]"
         >
           {t('max')}
         </Button>
       </div>
 
-      <div className="w-[93vw] text-sm text-[#C9C6CE] mb-4 font-semibold tracking-tighter text-[12px]">
+      <div className="w-[93vw] text-sm text-hint mb-4 font-semibold tracking-tighter text-[12px]">
         <div className="flex justify-between">
           <span className="text-left">{t('min_sum')}</span>
           <span className="text-right">{minAmount} USDT</span>

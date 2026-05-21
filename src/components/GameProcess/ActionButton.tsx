@@ -94,7 +94,7 @@ export function ActionButtons({
             <button
               onClick={() => handleButtonPress('fold', onFold)}
               className={`flex flex-col items-center justify-center w-[95px] h-[42px] text-white rounded-lg action-button-shadow  ${isPressed.fold ? 'button-press' : ''}`}
-              style={{ backgroundColor: '#FF443A' }}
+              style={{ backgroundColor: 'var(--red)' }}
             >
               <img src={passIcon} alt={t('pass')} style={{ width: '16px', height: '16px' }} />
               <span className="-mt-1">{t('pass')}</span>
@@ -152,7 +152,7 @@ export function ActionButtons({
             <button
               onClick={() => handleButtonPress('fold', onFold)}
               className={`flex flex-col items-center justify-center w-[95px] h-[42px] text-white rounded-lg action-button-shadow  ${isPressed.fold ? 'button-press' : ''}`}
-              style={{ backgroundColor: '#FF443A' }}
+              style={{ backgroundColor: 'var(--red)' }}
             >
               <img src={passIcon} alt={t('pass')} style={{ width: '16px', height: '16px' }} />
               <span className="-mt-1">{t('pass')}</span>

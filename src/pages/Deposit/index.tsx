@@ -78,7 +78,7 @@ export function Deposit({ setCurrentPage }: DepositProps) {
               width: '100%',
               height: '40px',
               borderRadius: '8px',
-              background: 'linear-gradient(0deg, #36333B 7.5%, #46434B 100%, #48454D 100%)',
+              background: 'linear-gradient(0deg, var(--bg2) 7.5%, var(--bg2) 100%, var(--bg3) 100%)',
               color: '#FFFFFF',
               fontWeight: 600,
               fontSize: '16px',

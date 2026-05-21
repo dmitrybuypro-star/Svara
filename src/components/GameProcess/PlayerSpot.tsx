@@ -455,7 +455,7 @@ export function PlayerSpot({
                     style={{
                       borderRadius: `${8 * scale}px`,
                       background:
-                        "linear-gradient(180deg, #48454D 0%, rgba(255, 255, 255, 0.3) 50%, #2D2B31 100%)",
+                        "linear-gradient(180deg, var(--bg3) 0%, rgba(255, 255, 255, 0.3) 50%, var(--bg) 100%)",
                     }}
                   ></div>
                   <div
@@ -466,7 +466,7 @@ export function PlayerSpot({
                       right: `${1 * scale}px`,
                       bottom: `${1 * scale}px`,
                       borderRadius: `${7 * scale}px`,
-                      background: "linear-gradient(to top, #000000, #36333B)",
+                      background: "linear-gradient(to top, #000000, var(--bg2))",
                     }}
                   >
                     <div
@@ -649,7 +649,7 @@ export function PlayerSpot({
                   style={{
                     borderRadius: `${8 * scale}px`,
                     background:
-                      "linear-gradient(180deg, #48454D 0%, rgba(255, 255, 255, 0.3) 50%, #2D2B31 100%)",
+                      "linear-gradient(180deg, var(--bg3) 0%, rgba(255, 255, 255, 0.3) 50%, var(--bg) 100%)",
                   }}
                 ></div>
                 <div
@@ -660,7 +660,7 @@ export function PlayerSpot({
                     right: `${1 * scale}px`,
                     bottom: `${1 * scale}px`,
                     borderRadius: `${7 * scale}px`,
-                    background: "linear-gradient(to top, #000000, #36333B)",
+                    background: "linear-gradient(to top, #000000, var(--bg2))",
                   }}
                 >
                   <div
@@ -857,7 +857,7 @@ export function PlayerSpot({
               style={{
                 width: `${22 * scale}px`,
                 height: `${22 * scale}px`,
-                backgroundColor: "#FF443A",
+                backgroundColor: "var(--red)",
                 borderRadius: "50%",
                 ...(openCardsPosition === "bottom" && {
                   left: "50%",

@@ -36,7 +36,7 @@ export function SlidePanel({ isOpen, onRangeChange }: SlidePanelProps) {
       style={{
         boxShadow: '0px 5.5px 10px rgba(0, 0, 0, 0.25), 0px -2px 8px rgba(0, 0, 0, 0.3)',
         borderRadius: '0 0 8px 8px',
-        background: '#48454D',
+        background: 'var(--bg3)',
         position: 'relative',
         overflow: 'visible',
         zIndex: -1,
@@ -66,7 +66,7 @@ export function SlidePanel({ isOpen, onRangeChange }: SlidePanelProps) {
             height: '34px',
             margin: '0 auto',
             maxWidth: '320px',
-            background: '#48454D',
+            background: 'var(--bg3)',
             overflow: 'hidden',
             position: 'relative',
             border: '1px solid rgba(255, 255, 255, 0.08)'

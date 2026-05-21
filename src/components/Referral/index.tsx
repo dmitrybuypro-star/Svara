@@ -69,7 +69,7 @@ export function Referral({ onClose }: ReferralProps) {
     <div className="fixed inset-0 bg-black bg-opacity-50 backdrop-blur-sm flex items-center justify-center z-50 p-4">
       {showSuccess && <PopSuccess onClose={() => setShowSuccess(false)} />}
       {isRefrulesVisible && <Refrules onClose={() => setIsRefrulesVisible(false)} />}
-      <div className="bg-[#2E2B33] w-[330px] rounded-lg p-4 relative flex flex-col items-center gap-4">
+      <div className="bg-primary w-[330px] rounded-lg p-4 relative flex flex-col items-center gap-4">
         <h2 className="text-white font-bold text-lg text-center">{t('referral_program')}</h2>
         <button onClick={onClose} className="absolute top-4 right-4 z-10">
           <img src={closeIcon} alt="Close" className="w-6 h-6" />
@@ -108,7 +108,7 @@ export function Referral({ onClose }: ReferralProps) {
               <Button 
                 variant="tertiary" 
                 onClick={handleCopy}
-                className="w-[140px] h-[36px] !bg-[#2E2B33] font-medium text-sm leading-normal tracking-tighter rounded-lg"
+                className="w-[140px] h-[36px] !bg-primary font-medium text-sm leading-normal tracking-tighter rounded-lg"
                 icon={copyIcon}
                 iconClassName="w-4 h-4"
               >
@@ -117,7 +117,7 @@ export function Referral({ onClose }: ReferralProps) {
               <Button 
                 variant="tertiary" 
                 onClick={handleShare}
-                className="w-[140px] h-[36px] !bg-[#2E2B33] font-medium text-sm leading-normal tracking-tighter rounded-lg"
+                className="w-[140px] h-[36px] !bg-primary font-medium text-sm leading-normal tracking-tighter rounded-lg"
               >
                 {t('share')}
               </Button>
@@ -129,7 +129,7 @@ export function Referral({ onClose }: ReferralProps) {
         <div className="w-[298px]">
           <div className="flex items-center gap-2 mb-2">
             <h3 className="font-semibold text-base leading-tight tracking-tighter text-white">{t('your_referrals')}</h3>
-            <div className="bg-[#46434B] w-[26px] h-[21px] rounded-lg flex items-center justify-center">
+            <div className="bg-secondary w-[26px] h-[21px] rounded-lg flex items-center justify-center">
               <span className="font-semibold text-[13px] leading-tight tracking-tighter text-white">{referralCount}</span>
             </div>
           </div>
