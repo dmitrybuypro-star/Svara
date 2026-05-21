@@ -6,6 +6,7 @@ import { Referral } from '@/components/Referral';
 import { Gamerules } from '@/components/LongRead/gamerules';
 import { PopSuccess } from '@/components/PopSuccess';
 import { Footer } from '@/components/Footer';
+import { ThemeToggle } from '@/components/ThemeToggle';
 import sharpIcon from '@/assets/sharp.png';
 import languageIcon from '@/assets/language.png';
 import depositHistoryIcon from '@/assets/deposit_history.png';
@@ -193,6 +194,10 @@ export function More({ userData, setCurrentPage }: MoreProps) {
           >
             {t('support_chat')}
           </Button>
+
+          <div className="pt-4 w-full">
+            <ThemeToggle />
+          </div>
 
           <div className="pt-4 w-full">
             <h3 className="font-semibold text-lg text-white tracking-tighter leading-tight mb-2 text-left">{t('wallet_for_withdraw')}</h3>
