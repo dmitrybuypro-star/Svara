@@ -6,6 +6,23 @@ import { useState } from 'react';
 
 import { GameState } from '@/types/game';
 
+// Button surfaces — ported from Svara_v143 GameRoom Actions. Vertical
+// gradient + inset top highlight + bottom shadow give each action button
+// a tactile, raised look instead of a flat colour.
+const BTN_BG = {
+  blue: 'linear-gradient(180deg, #3293db 0%, #1c6cae 100%)',
+  red: 'linear-gradient(180deg, #ec5959 0%, #c52d2d 100%)',
+  green: 'linear-gradient(180deg, #6cd87a 0%, #3eb24f 100%)',
+} as const;
+const BTN_SHADOW = {
+  blue:
+    'inset 0 1px 0 rgba(255,255,255,0.28), inset 0 -1px 0 rgba(0,0,0,0.20), 0 2px 8px rgba(36,129,204,0.40)',
+  red:
+    'inset 0 1px 0 rgba(255,255,255,0.28), inset 0 -1px 0 rgba(0,0,0,0.20), 0 2px 8px rgba(226,59,59,0.40)',
+  green:
+    'inset 0 1px 0 rgba(255,255,255,0.28), inset 0 -1px 0 rgba(0,0,0,0.20), 0 2px 8px rgba(77,205,94,0.40)',
+} as const;
+
 const formatAmount = (amount: number): string => {
   const num = Number(amount);
   const fixed = num.toFixed(2);
@@ -93,13 +110,13 @@ export function ActionButtons({
           <div className="relative">
             <button
               onClick={() => handleButtonPress('fold', onFold)}
-              className={`flex flex-col items-center justify-center w-[95px] h-[42px] text-white rounded-lg action-button-shadow  ${isPressed.fold ? 'button-press' : ''}`}
-              style={{ backgroundColor: 'var(--red)' }}
+              className={`flex flex-col items-center justify-center w-[95px] h-[42px] text-white rounded-lg ${isPressed.fold ? 'button-press' : ''}`}
+              style={{ background: BTN_BG.red, boxShadow: BTN_SHADOW.red }}
             >
               <img src={passIcon} alt={t('pass')} style={{ width: '16px', height: '16px' }} />
               <span className="-mt-1">{t('pass')}</span>
             </button>
-            <div 
+            <div
               className="absolute text-white w-full text-center"
               style={{
                 fontWeight: 500,
@@ -117,10 +134,10 @@ export function ActionButtons({
           {/* Call Button */}
           <button
             onClick={() => handleButtonPress('call', onCall)}
-            className={`flex flex-col items-center justify-center w-[95px] h-[42px] text-white rounded-lg action-button-shadow  ${
+            className={`flex flex-col items-center justify-center w-[95px] h-[42px] text-white rounded-lg ${
               isCallDisabled ? 'opacity-50 cursor-not-allowed' : ''
             } ${isPressed.call ? 'button-press' : ''}`}
-            style={{ backgroundColor: '#0E5C89' }}
+            style={{ background: BTN_BG.blue, boxShadow: BTN_SHADOW.blue }}
             disabled={isCallDisabled}
           >
             <span>${formatAmount(gameState?.lastActionAmount ? (gameState?.lastActionAmount==gameState?.lastBlindBet? gameState?.lastActionAmount*2 || 0 : gameState?.lastActionAmount || 0) : 0)}</span>
@@ -130,10 +147,10 @@ export function ActionButtons({
           {/* Raise Button */}
           <button
             onClick={() => handleButtonPress('raise', onRaise)}
-            className={`flex flex-col items-center justify-center w-[95px] h-[42px] text-white rounded-lg action-button-shadow  ${
+            className={`flex flex-col items-center justify-center w-[95px] h-[42px] text-white rounded-lg ${
               isRaiseDisabled ? 'opacity-50 cursor-not-allowed' : ''
             } ${isPressed.raise ? 'button-press' : ''}`}
-            style={{ backgroundColor: '#56BF00' }}
+            style={{ background: BTN_BG.green, boxShadow: BTN_SHADOW.green }}
             disabled={isRaiseDisabled}
           >
             <img src={raiseIcon} alt={t('raise')} style={{ width: '19px', height: '14px' }} />
@@ -151,8 +168,8 @@ export function ActionButtons({
           <div className="relative">
             <button
               onClick={() => handleButtonPress('fold', onFold)}
-              className={`flex flex-col items-center justify-center w-[95px] h-[42px] text-white rounded-lg action-button-shadow  ${isPressed.fold ? 'button-press' : ''}`}
-              style={{ backgroundColor: 'var(--red)' }}
+              className={`flex flex-col items-center justify-center w-[95px] h-[42px] text-white rounded-lg ${isPressed.fold ? 'button-press' : ''}`}
+              style={{ background: BTN_BG.red, boxShadow: BTN_SHADOW.red }}
             >
               <img src={passIcon} alt={t('pass')} style={{ width: '16px', height: '16px' }} />
               <span className="-mt-1">{t('pass')}</span>
@@ -173,13 +190,12 @@ export function ActionButtons({
           </div>
         )}
         
-        {canCall && (
-          <button
+        {canCall && (     <button
             onClick={() => handleButtonPress('call', onCall)}
-            className={`flex flex-col items-center justify-center w-[95px] h-[42px] text-white rounded-lg action-button-shadow  ${
+            className={`flex flex-col items-center justify-center w-[95px] h-[42px] text-white rounded-lg ${
               isCallDisabled ? 'opacity-50 cursor-not-allowed' : ''
             } ${isPressed.call ? 'button-press' : ''}`}
-            style={{ backgroundColor: '#0E5C89' }}
+            style={{ background: BTN_BG.blue, boxShadow: BTN_SHADOW.blue }}
             disabled={isCallDisabled}
           >
             <span>${formatAmount(callAmount)}</span>
@@ -190,10 +206,10 @@ export function ActionButtons({
         {canRaise && (
           <button
             onClick={() => handleButtonPress('raise', onRaise)}
-            className={`flex flex-col items-center justify-center w-[95px] h-[42px] text-white rounded-lg action-button-shadow  ${
+            className={`flex flex-col items-center justify-center w-[95px] h-[42px] text-white rounded-lg ${
               isRaiseDisabled ? 'opacity-50 cursor-not-allowed' : ''
             } ${isPressed.raise ? 'button-press' : ''}`}
-            style={{ backgroundColor: '#56BF00' }}
+            style={{ background: BTN_BG.green, boxShadow: BTN_SHADOW.green }}
             disabled={isRaiseDisabled}
           >
             <img src={raiseIcon} alt={t('raise')} style={{ width: '19px', height: '14px' }} />
@@ -205,10 +221,10 @@ export function ActionButtons({
         {canLook && (
           <button
             onClick={() => handleButtonPress('look', onLook)}
-            className={`flex flex-col items-center justify-center w-[95px] h-[42px] text-white rounded-lg action-button-shadow  ${
+            className={`flex flex-col items-center justify-center w-[95px] h-[42px] text-white rounded-lg ${
               blindButtonsDisabled ? 'opacity-50 cursor-not-allowed' : ''
             } ${isPressed.look ? 'button-press' : ''}`}
-            style={{ backgroundColor: '#0E5C89' }}
+            style={{ background: BTN_BG.blue, boxShadow: BTN_SHADOW.blue }}
             disabled={blindButtonsDisabled}
           >
             <img src={lookIcon} alt={t('open')} style={{ width: '42px', height: '13px' }} />
@@ -219,10 +235,10 @@ export function ActionButtons({
         {canBlindBet && (
           <button
             onClick={() => handleButtonPress('blindBet', onBlindBet)}
-            className={`flex flex-col items-center justify-center w-[95px] h-[42px] text-white rounded-lg action-button-shadow  ${
+            className={`flex flex-col items-center justify-center w-[95px] h-[42px] text-white rounded-lg ${
               blindButtonsDisabled || isBlindBetDisabled ? 'opacity-50 cursor-not-allowed' : ''
             } ${isPressed.blindBet ? 'button-press' : ''}`}
-            style={{ backgroundColor: '#0E5C89' }}
+            style={{ background: BTN_BG.blue, boxShadow: BTN_SHADOW.blue }}
             disabled={blindButtonsDisabled || isBlindBetDisabled}
           >
             <span>${formatAmount(minBet)}</span>
