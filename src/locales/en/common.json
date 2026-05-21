@@ -162,6 +162,7 @@
   "refrules_space": " ",
   "refrules_condition5": "When your accumulated balance reaches $10, the amount is automatically transferred to your game balance.",
   "join_game_now": "Join the game right now",
+  "full": "Full",
   "rooms_not_found": "Rooms not found",
   "select_currency": "Select currency",
   "show_only": "Show only",

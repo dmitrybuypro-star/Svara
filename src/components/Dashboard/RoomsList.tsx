@@ -65,6 +65,8 @@ export function RoomsList({ searchId, isAvailableFilter, stakeRange, socket, set
             setCurrentPage={setCurrentPage}
             balance={balance}
             setNotification={setNotification}
+            maxPlayers={room.maxPlayers}
+            hasPassword={Boolean(room.password)}
           />
         ))
       ) : (
