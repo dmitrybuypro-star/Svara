@@ -52,6 +52,8 @@ export type RoomProps = {
   setCurrentPage: (page: Page, data?: Record<string, unknown>) => void;
   balance: string;
   setNotification: (type: NotificationType | null) => void;
+  maxPlayers?: number;
+  hasPassword?: boolean;
 };
 
 export type ReferralProps = {
