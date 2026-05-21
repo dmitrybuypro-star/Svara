@@ -71,9 +71,9 @@ export function Room({ roomId, players, stake, setCurrentPage, balance, setNotif
          
         }}
       >
-        <p className="text-sm font-semibold text-[#C9C6CE] text-center m-0">{t('room')}</p>
-        <p className="text-sm font-semibold text-[#C9C6CE] text-center m-0">{t('players')}</p>
-        <p className="text-sm font-semibold text-[#C9C6CE] text-center m-0">{t('stake')}</p>
+        <p className="text-sm font-semibold text-hint text-center m-0">{t('room')}</p>
+        <p className="text-sm font-semibold text-hint text-center m-0">{t('players')}</p>
+        <p className="text-sm font-semibold text-hint text-center m-0">{t('stake')}</p>
         <YellowButton 
           style={{ marginTop: '5px' }} 
           onClick={handleJoin}
@@ -94,7 +94,7 @@ export function Room({ roomId, players, stake, setCurrentPage, balance, setNotif
         />
         <p className="text-base font-semibold text-white text-left m-0">№{roomId.slice(0, 8)}</p>
         <p className="text-base font-semibold text-center m-0">
-          <span style={{ color: '#12B754' }}>{players}</span>
+          <span style={{ color: 'var(--green)' }}>{players}</span>
           <span className="text-white"> / 6</span>
         </p>
         <p className="text-base font-semibold text-white text-center m-0">${stake}</p>

@@ -52,12 +52,12 @@ export function ConfirmDeposit({ address, currency, trackerId }: ConfirmDepositP
         <h2 className="text-lg font-semibold text-white mb-2 flex items-center text-left">
           Пополнение с {currency} <img src={tetherIcon} alt={currency} className="w-6 h-6 ml-2" />
         </h2>
-        <p className="font-inter font-medium text-sm leading-normal tracking-tight text-[#C9C6CE] text-left mb-4">
+        <p className="font-inter font-medium text-sm leading-normal tracking-tight text-hint text-left mb-4">
           Отправляй по этому адресу только {currency}, иначе средства могут быть утеряны.
         </p>
         <div className="bg-red-900 bg-opacity-30 rounded-lg p-3 mb-4 w-full flex items-center justify-center relative">
           <img src={warningIcon} alt="Warning" className="w-6 h-6 absolute left-[23px] top-[50%] -translate-y-[50%]" />
-          <span className="text-[#C9C6CE] font-inter text-xs text-center">
+          <span className="text-hint font-inter text-xs text-center">
             Это временный адрес для депозита,<br/> осталось минут: {minutes}:{seconds < 10 ? '0' : ''}{seconds}
           </span>
         </div>
@@ -100,7 +100,7 @@ export function ConfirmDeposit({ address, currency, trackerId }: ConfirmDepositP
       </div>
 
       {/* Минимальная сумма и комиссия */}
-      <div className="w-[100%] text-[#C9C6CE] mb-4">
+      <div className="w-[100%] text-hint mb-4">
         <div className="flex justify-between">
           <span 
             className="text-left"

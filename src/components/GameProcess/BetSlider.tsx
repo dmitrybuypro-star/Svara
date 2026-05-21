@@ -174,7 +174,7 @@ export function BetSlider({
                   height: '19px',
                   borderRadius: '4px',
                   backgroundColor: isDisabled ? 'rgba(255, 255, 255, 0.03)' : 'rgba(255, 255, 255, 0.06)',
-                  color: isDisabled ? '#666' : '#C9C6CE',
+                  color: isDisabled ? '#666' : 'var(--hint)',
                   WebkitTapHighlightColor: 'transparent',
                   touchAction: 'manipulation'
                 }}

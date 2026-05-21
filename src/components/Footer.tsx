@@ -52,7 +52,7 @@ export function Footer() {
           y="53%"
           textAnchor="middle"
           dy=".3em"
-          fill="#C9C6CE"
+          fill="var(--hint)"
           style={{
             fontStyle: 'normal',
             fontWeight: 600, // Как в ButtonGroup

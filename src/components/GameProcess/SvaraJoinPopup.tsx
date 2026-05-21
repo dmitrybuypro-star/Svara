@@ -40,7 +40,7 @@ const SvaraAvatar = ({ player }: { player: Player }) => {
           style={{
             width: '22px',
             height: '22px',
-            backgroundColor: '#FF443A',
+            backgroundColor: 'var(--red)',
             borderRadius: '50%',
             fontWeight: 500,
             fontSize: '14px'
@@ -155,7 +155,7 @@ export function SvaraJoinPopup({ gameState, userData, actions }: SvaraJoinPopupP
                     className={`w-[224px] h-[32px] rounded-lg text-white font-bold text-sm ${
                       hasConfirmed 
                         ? 'bg-gray-500 cursor-not-allowed opacity-70' 
-                        : 'bg-[#FF443A] hover:bg-[#FF443A]/90 cursor-pointer'
+                        : 'bg-button-withdraw hover:bg-button-withdraw/90 cursor-pointer'
                     }`}
                     disabled={hasConfirmed}
                   >
@@ -173,7 +173,7 @@ export function SvaraJoinPopup({ gameState, userData, actions }: SvaraJoinPopupP
                   </button>
                   <button 
                     onClick={actions.skipSvara}
-                    className="w-[224px] h-[32px] rounded-lg bg-[#FF443A] text-white font-bold text-sm"
+                    className="w-[224px] h-[32px] rounded-lg bg-button-withdraw text-white font-bold text-sm"
                   >
                     {t('skip_with_timer', { timer })}
                   </button>

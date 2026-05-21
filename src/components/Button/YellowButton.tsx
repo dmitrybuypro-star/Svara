@@ -26,7 +26,7 @@ export function YellowButton({
   const finalSizeClasses = sizeClasses[size];
 
   const activeClasses = 'text-black bg-[linear-gradient(180deg,#FFC53F_7.5%,#AF6600_100%)]';
-  const inactiveClasses = 'bg-[#48454D] text-[#3B3846]';
+  const inactiveClasses = 'bg-elevated text-hint';
 
   const buttonClasses = clsx(
     finalSizeClasses,
