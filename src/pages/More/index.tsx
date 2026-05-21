@@ -9,6 +9,7 @@ import { Footer } from '@/components/Footer';
 import sharpIcon from '@/assets/sharp.png';
 import languageIcon from '@/assets/language.png';
 import depositHistoryIcon from '@/assets/deposit_history.png';
+import cupIcon from '@/assets/cup.png';
 import refIcon from '@/assets/ref.png';
 import channelIcon from '@/assets/channel.png';
 import licenseIcon from '@/assets/license.png';
@@ -107,6 +108,20 @@ export function More({ userData, setCurrentPage }: MoreProps) {
             style={{ height: '53px' }}
           >
             {t('deposit_history')}
+          </Button>
+          <Button
+            variant="secondary"
+            fullWidth
+            icon={cupIcon}
+            typeLeftButton={true}
+            rightIcon={rightIcon}
+            justify="start"
+            iconClassName="w-[24px] h-[24px]"
+            rightIconClassName="w-[6px] h-[17px]"
+            onClick={() => setCurrentPage('rating')}
+            style={{ height: '53px' }}
+          >
+            {t('rating')}
           </Button>
           <Button
             variant="secondary"

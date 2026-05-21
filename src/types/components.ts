@@ -132,7 +132,7 @@ export type FilterProps = {
 
 export type ButtonGroupProps = {
   onMoreClick: () => void;
-  onComingSoonClick: () => void;
+  onTournamentsClick: () => void;
   onCreateRoomClick: () => void;
 };
 

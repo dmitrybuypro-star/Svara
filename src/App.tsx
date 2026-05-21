@@ -12,6 +12,8 @@ import { AddWallet } from "./pages/AddWallet";
 import { More } from "./pages/More";
 import { DepositHistory } from "./pages/DepositHistory";
 import { GameRoom } from "./pages/GameRoom";
+import { Tournaments } from "./pages/Tournaments";
+import { Rating } from "./pages/Rating";
 import { PopSuccess } from "./components/PopSuccess";
 import { initTelegramSdk } from "./utils/init";
 import { apiService } from "./services/api/api";
@@ -84,7 +86,9 @@ type Page =
   | "confirmWithdraw"
   | "addWallet"
   | "depositHistory"
-  | "gameRoom";
+  | "gameRoom"
+  | "tournaments"
+  | "rating";
 
 function App() {
   const isDark = isMiniAppDark();
@@ -129,7 +133,9 @@ function App() {
       currentPage === "withdraw" ||
       currentPage === "addWallet" ||
       currentPage === "depositHistory" ||
-      currentPage === "gameRoom"
+      currentPage === "gameRoom" ||
+      currentPage === "tournaments" ||
+      currentPage === "rating"
     ) {
       setCurrentPage("dashboard");
     } else if (currentPage === "confirmDeposit") {
@@ -351,6 +357,10 @@ function App() {
             setCurrentPage={handleSetCurrentPage}
             userId={String(userData.id)}
           />
+        ) : currentPage === "tournaments" ? (
+          <Tournaments />
+        ) : currentPage === "rating" ? (
+          <Rating />
         ) : currentPage === "gameRoom" && pageData && pageData.roomId ? (
           <PositionsProvider>
             <GameRoom
