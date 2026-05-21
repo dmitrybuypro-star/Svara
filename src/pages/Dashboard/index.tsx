@@ -42,8 +42,8 @@ export function Dashboard({ onMoreClick, setCurrentPage, balance, walletAddress,
     }
   };
 
-  const handleComingSoon = () => {
-    setNotification('comingSoon');
+  const handleTournaments = () => {
+    setCurrentPage('tournaments');
   };
 
   const handleCreateRoomClick = () => {
@@ -79,7 +79,7 @@ export function Dashboard({ onMoreClick, setCurrentPage, balance, walletAddress,
     <div className="bg-primary min-h-screen flex flex-col">
       <div className="flex-1">
         <Header user={userData} balance={balance} onWithdrawClick={handleWithdrawClick} setCurrentPage={setCurrentPage} />
-        <ButtonGroup onMoreClick={onMoreClick} onComingSoonClick={handleComingSoon} onCreateRoomClick={handleCreateRoomClick} />
+        <ButtonGroup onMoreClick={onMoreClick} onTournamentsClick={handleTournaments} onCreateRoomClick={handleCreateRoomClick} />
         <Filter
           onSearchChange={setSearchId}
           onAvailabilityChange={setIsAvailableFilter}
